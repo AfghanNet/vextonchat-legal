@@ -1,80 +1,88 @@
 <!doctype html>
-<html lang="en">
+<html lang='en'>
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
-  <meta name="description" content="What the VextonChat beta stores, what encryption protects, and the choices available to you.">
+  <meta charset='utf-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <meta name='robots' content='noindex'>
+  <meta name='description' content='What the VextonChat beta stores, what encryption protects, and the choices available to you.'>
   <title>Privacy Policy | VextonChat</title>
-  <link rel="stylesheet" href="./base.css">
-  <link rel="stylesheet" href="./legal.css">
+  <link rel='stylesheet' href='./base.css'>
+  <link rel='stylesheet' href='./legal.css'>
 </head>
 <body>
-  <a class="skip" href="#document">Skip to the policy</a>
-  <header class="site-head">
-    <div class="shell head-inner">
-      <span class="wordmark">VextonChat</span>
-      <nav class="site-nav" aria-label="Legal documents">
-        <a href="./index.html">Terms</a>
-        <a href="./privacy.html" aria-current="page">Privacy</a>
+  <a class='skip' href='#document'>Skip to the policy</a>
+  <header class='site-head'>
+    <div class='shell head-inner'>
+      <span class='wordmark'>VextonChat</span>
+      <nav class='site-nav' aria-label='Legal documents'>
+        <a href='./index.html'>Terms</a>
+        <a href='./privacy.html' aria-current='page'>Privacy</a>
       </nav>
     </div>
   </header>
-  <main id="document">
-    <div class="hero">
-      <div class="shell">
-        <p class="eyebrow">Invite-only beta / Privacy</p>
+  <main id='document'>
+    <div class='hero'>
+      <div class='shell'>
+        <p class='eyebrow'>Invite-only beta / Privacy</p>
         <h1>Privacy Policy</h1>
-        <p class="intro">What stays on your device, what the server needs to deliver messages, and what encryption does not protect.</p>
-        <p class="stamp">Effective <time datetime="2026-11-29">November 29, 2026</time></p>
+        <p class='intro'>What VextonChat stores, what encryption protects, and the choices you have.</p>
+        <p class='stamp'>Last updated <time datetime='2026-11-30'>November 30, 2026</time></p>
       </div>
     </div>
-    <div class="shell reading">
-      <nav class="contents" aria-label="On this page">
+    <div class='shell reading'>
+      <nav class='contents' aria-label='On this page'>
         <p>On this page</p>
         <ol>
-          <li><a href="#account">Account and activity</a></li>
-          <li><a href="#messages">Messages and encryption</a></li>
-          <li><a href="#device">Data on your device</a></li>
-          <li><a href="#providers">Hosting and push</a></li>
-          <li><a href="#retention">How long data stays</a></li>
-          <li><a href="#choices">Your choices</a></li>
+          <li><a href='#overview'>Who I am</a></li>
+          <li><a href='#account'>Account and activity</a></li>
+          <li><a href='#messages'>Messages and encryption</a></li>
+          <li><a href='#device'>Data on your device</a></li>
+          <li><a href='#providers'>Hosting and notifications</a></li>
+          <li><a href='#retention'>How long data is kept</a></li>
+          <li><a href='#choices'>Your choices and requests</a></li>
         </ol>
       </nav>
-      <article aria-label="Privacy Policy">
-        <section id="account">
+      <article aria-label='Privacy Policy'>
+        <section id='overview'>
+          <h2>Who I am</h2>
+          <p>VextonChat is built and run by an independent developer, referred to here as “I”. This policy explains what information VextonChat uses during the private beta, why it is needed, and what choices you have. I aim to use only what the app needs to work. The beta does not ask for your real phone number or email address.</p>
+        </section>
+        <section id='account'>
           <h2>Account and activity</h2>
-          <p>We use your username, display name, invite and account records, and a salted password hash to create and protect your account. The beta does not require a real phone number or email address for signup. If you add a bio or profile photo, other users may see it in the app.</p>
-          <p>The service also processes session records, public encryption keys, group and channel details and membership, VXN activity, and reports submitted through the app. We use these records to run the features you use, deliver messages, prevent abuse, and maintain the service.</p>
+          <p>To create and protect your account, I use your username, display name, invite and account records, and a salted hash of your password, so the password itself is never stored in readable form. If you add a bio or profile photo, other people in the app can see them.</p>
+          <p>To run the features you use, the service also handles session records, public encryption keys, group and channel details and membership, VXN activity, and reports sent through the app. I use these records to deliver messages, run the app, prevent abuse and keep the service working.</p>
+          <p>The optional phone number screens in the app are a preview. In the beta they do not send a code and do not store a number.</p>
         </section>
-        <section id="messages">
+        <section id='messages'>
           <h2>Messages and encryption</h2>
-          <p>VextonChat is designed to encrypt chat messages and attachments on the sender’s device and decrypt them on recipients’ devices. This end-to-end encryption is in testing and has not been independently audited. Profile photos, group photos, and group or channel names and descriptions are not end-to-end encrypted.</p>
-          <p>The server can still see delivery information, such as which accounts or conversations are involved and when messages are sent. Encryption does not prevent recipients from saving or sharing content, or someone with access to your unlocked device or browser profile from reading it.</p>
+          <p>Chat messages and attachments are designed to be encrypted on the sender’s device and decrypted on the recipient’s device, so the server holds them in encrypted form. This end-to-end encryption is still in testing and has not been independently audited, so please treat it as a work in progress.</p>
+          <p>A few things are not end-to-end encrypted: profile photos, group photos, and group or channel names and descriptions.</p>
+          <p>The server also needs some delivery information to do its job, such as which accounts or conversations are involved and when messages are sent. Encryption cannot stop a recipient from saving or sharing what you send them, and it cannot protect chats from someone who has access to your unlocked device or browser.</p>
         </section>
-        <section id="device">
+        <section id='device'>
           <h2>Data on your device</h2>
-          <p>The browser stores sign-in information, encryption keys, preferences, local message history, and cached attachments. Local chat history can include decrypted content. Signing out does not by itself erase that history. Clearing the site’s browser data can erase your local history and keys, and older messages may no longer be accessible.</p>
+          <p>Your browser stores your sign-in details, encryption keys, preferences, local message history and cached attachments. Local history can include decrypted content, and signing out does not erase it by itself. If you clear the site’s data in your browser, the history and keys on that device can be lost, and older messages may no longer be readable there.</p>
         </section>
-        <section id="providers">
-          <h2>Hosting and push</h2>
-          <p>The beta app runs on alwaysdata. Hosting and network infrastructure may process technical information, such as IP addresses, to operate and secure the service. If you open these documents on GitHub Pages, <a href="https://docs.github.com/free-pro-team@latest/github/working-with-github-pages/about-github-pages#data-collection" target="_blank" rel="noopener noreferrer">GitHub says it logs and stores visitor IP addresses for security</a>.</p>
-          <p>If you enable message push, we store a browser subscription and ask your browser or device provider to deliver generic alerts. Message alerts do not include the sender, conversation name, or message text. Push delivery can reveal that your device received an alert and when. Daily bonus reminders appear only inside the app.</p>
+        <section id='providers'>
+          <h2>Hosting and notifications</h2>
+          <p>The beta app runs on alwaysdata. Hosting and network infrastructure may process technical information, such as IP addresses, to operate and secure the service. If you read these documents on GitHub Pages, <a href='https://docs.github.com/free-pro-team@latest/github/working-with-github-pages/about-github-pages#data-collection' target='_blank' rel='noopener noreferrer'>GitHub states that it logs and stores visitor IP addresses for security</a>.</p>
+          <p>If you turn on message notifications, I store a browser subscription and ask your browser or device provider to deliver a generic alert. These alerts do not include the sender, the conversation name or the message text. Your device provider can see that an alert arrived and when. Daily bonus reminders appear only inside the app.</p>
         </section>
-        <section id="retention">
-          <h2>How long data stays</h2>
-          <p>The beta is configured to clean up uploaded chat attachments after about 30 days on the server. That cleanup does not remove copies saved on devices or cover all types of data. Delivery does not automatically erase server message records, and account, moderation, or backup records may last longer.</p>
+        <section id='retention'>
+          <h2>How long data is kept</h2>
+          <p>The beta is set up to clean up uploaded chat attachments from the server after about 30 days. This does not remove copies saved on devices, and it does not cover every type of data. Delivering a message does not automatically erase its server record. Account, moderation and backup records may be kept for longer while they are needed to run and protect the service, for example so it can be restored after a failure.</p>
         </section>
-        <section id="choices">
-          <h2>Your choices</h2>
-          <p>You can edit your profile, turn off message notifications and bonus reminders, or sign out. You can also revoke push permission in your browser. Clearing chats or browser storage does not erase other people’s copies or delete your account on the server.</p>
-          <p>To ask about access, correction, or account deletion, ask the person who issued your invite to connect you directly with the beta operator. There is no self-service account deletion in this beta. Do not send your password, private keys, or private conversation contents with your request.</p>
+        <section id='choices'>
+          <h2>Your choices and requests</h2>
+          <p>You can edit your profile, turn off message notifications and bonus reminders, or sign out. You can also withdraw notification permission in your browser. Clearing chats or browser storage on your device does not remove other people’s copies, and it does not delete your account on the server.</p>
+          <p>You can ask me what is held about your account, ask for a correction, or ask for your account to be deleted. There is no self-service account deletion in the beta yet, so please ask the person who invited you to put you in touch with me, and I will do my best to help. Please never include your password, private keys or private conversations in a request.</p>
+          <p>As VextonChat grows, this policy will be updated, and I will change the date at the top of this page when that happens.</p>
         </section>
       </article>
     </div>
   </main>
-  <footer class="site-footer">
-    <div class="shell footer-inner"><span>VextonChat beta</span><a href="./index.html">Read the Terms of Service</a></div>
+  <footer class='site-footer'>
+    <div class='shell footer-inner'><span>VextonChat beta</span><a href='./index.html'>Read the Terms of Service</a></div>
   </footer>
 </body>
 </html>
